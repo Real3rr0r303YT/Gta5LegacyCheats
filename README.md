@@ -156,6 +156,10 @@ The ScriptHookV SDK itself is **not** included in this repository – `build.sh`
 
 ---
 
+## Support
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-3rr0r303YT-D71921?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/3rr0r303YT)
+
 ## License
 
 This project is licensed under the **GNU General Public License v3.0** – see [LICENSE](LICENSE).
