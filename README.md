@@ -167,3 +167,9 @@ This project is licensed under the **GNU General Public License v3.0** – see [
 ScriptHookV and its SDK are © Alexander Blade and are **not** part of this project.
 
 **Made by 3rr0r303YT on TikTok**
+
+## License
+
+Copyright (C) 2026 Real3rr0r303YT
+
+Licensed under the GNU General Public License v3.0 (GPLv3). See [LICENSE](LICENSE).
